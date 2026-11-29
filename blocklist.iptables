@@ -1,5 +1,5 @@
 # ScanGuard blocklist (iptables-restore format)
-# Generated: 2026-11-29T14:23:23+00:00
+# Generated: 2026-11-29T21:52:52+00:00
 # Entries: 323
 
 *filter
