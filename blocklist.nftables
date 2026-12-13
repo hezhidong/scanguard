@@ -1,5 +1,5 @@
 # ScanGuard blocklist (nftables format)
-# Generated: 2026-12-13T07:23:08+00:00
+# Generated: 2026-12-13T22:59:20+00:00
 # Entries: 323
 table inet scanguard {
   set blocklist {
