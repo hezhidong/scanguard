@@ -1,5 +1,5 @@
 # ScanGuard community blocklist
-# Generated: 2026-12-19T18:18:34+00:00
+# Generated: 2026-12-19T21:29:17+00:00
 # Min severity: high
 # Entries: 323
 # Source: https://github.com/hezhidong/scanguard
